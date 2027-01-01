@@ -38,8 +38,8 @@
     <h2>繁體中文</h2>
     <ul>
       <li><strong>不會傳送或出售您的資料：</strong>本擴充功能不會將您的瀏覽紀錄、點擊的網址或網頁內容傳送給開發者或任何第三方，也不會出售或分享。不會蒐集姓名、電子郵件、密碼、表單內容或 Cookie，也不需註冊帳號。</li>
-      <li><strong>在本機處理的資料：</strong>為了提供詐騙連結警示，當您將滑鼠移到連結上、點擊連結，或在擴充功能中貼上網址時，本擴充功能會讀取該網址並在您的瀏覽器內檢查。</li>
-      <li><strong>儲存在您裝置上的資料：</strong>功能設定、信任白名單、自訂黑名單、統計數字、公開黑名單快取，以及最近 50 筆被標示為可疑的連結（網址、網域、風險分數、原因、時間與處理結果），皆只存於 <code>chrome.storage.local</code>。您可隨時在擴充功能中清除攔截紀錄、移除名單；解除安裝後，上述資料會一併刪除。</li>
+      <li><strong>在本機處理的資料：</strong>為了提供詐騙連結警示，當您開啟網頁、將滑鼠移到連結上、點擊連結，或在擴充功能中貼上網址時，本擴充功能會讀取該網址並在您的瀏覽器內檢查。</li>
+      <li><strong>儲存在您裝置上的資料：</strong>功能設定、信任白名單、自訂黑名單、統計數字、公開黑名單快取，以及最近 50 筆被標示為可疑的連結或網站（網址、網域、風險分數、原因、時間與處理結果），皆只存於 <code>chrome.storage.local</code>。您在警告中選擇仍要前往的網域，會暫存於記憶體（<code>chrome.storage.session</code>），關閉瀏覽器後即清除。您可隨時在擴充功能中清除攔截紀錄、移除名單；解除安裝後，上述資料會一併刪除。</li>
       <li><strong>公開黑名單下載：</strong>本擴充功能會定期，或在您手動更新時，從台灣政府資料開放平臺（165 反詐騙開放資料）與 OpenPhish 下載公開名單。1.0.0 版另會連線至 Phishing.Database，自 1.1.0 版起已移除。請求不包含您的瀏覽紀錄或點擊的網址；與任何網路連線相同，這些網站會收到您的 IP 位址。</li>
       <li><strong>有限使用聲明：</strong>本擴充功能使用的資訊僅用於提供詐騙連結檢查與警示，並遵守 Chrome 線上應用程式商店使用者資料政策，包括「有限使用」規定。</li>
       <li><strong>聯絡方式：</strong>如有疑問，請透過 Chrome 線上應用程式商店的「支援」分頁聯絡開發者。</li>
@@ -50,8 +50,8 @@
     <h2>English (Privacy Policy)</h2>
     <ul>
       <li><strong>We do not send or sell your data: </strong>Your browsing history, clicked links and page content are never sent to the developer or any third party, and are never sold or shared. We do not collect names, email addresses, passwords, form contents or cookies. No account is needed.</li>
-      <li><strong>Data processed on your device: </strong>To warn you about scam links, the extension reads the address of a link when you hover over it, click it, or paste it into the extension, and checks it inside your browser.</li>
-      <li><strong>Data stored on your device: </strong>Settings, your allowlist and blocklist, counters, the cached public blocklist, and the last 50 links flagged as suspicious (address, domain, risk score, reason, time and outcome) are stored only in <code>chrome.storage.local</code>. You can clear the history and edit your lists at any time. Uninstalling the extension deletes this data.</li>
+      <li><strong>Data processed on your device: </strong>To warn you about scam links, the extension reads the address of each page you open, and of links you hover over, click or paste into the extension, and checks it inside your browser.</li>
+      <li><strong>Data stored on your device: </strong>Settings, your allowlist and blocklist, counters, the cached public blocklist, and the last 50 links or sites flagged as suspicious (address, domain, risk score, reason, time and outcome) are stored only in <code>chrome.storage.local</code>. Domains you choose to visit despite a warning are kept in memory (<code>chrome.storage.session</code>) and cleared when you close the browser. You can clear the history and edit your lists at any time. Uninstalling the extension deletes this data.</li>
       <li><strong>Public blocklist downloads: </strong>Periodically, or when you choose to update, the extension downloads public lists from Taiwan's Government Open Data Platform (165 Anti-Fraud Open Data) and OpenPhish. Version 1.0.0 also contacted Phishing.Database, which was removed in version 1.1.0. Requests do not include your browsing history or clicked links. As with any network connection, those sites receive your IP address.</li>
       <li><strong>Limited Use: </strong>Information used by this extension is used only to check links and warn about scams. Its use complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</li>
       <li><strong>Contact: </strong>For questions, contact the developer through the Support tab on the Chrome Web Store listing.</li>
